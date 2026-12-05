@@ -18,6 +18,9 @@ const Navbar = () => {
             <li>
               <Link href="/about/team">Team</Link>
             </li>
+            <li>
+              <Link href="/admin">Admin home</Link>
+            </li>
           </ul>
         </nav>
       </header>

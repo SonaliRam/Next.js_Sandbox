@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import Navbar from "../component/navbar";
-import "./globals.css";
+import Navbar from "../../component/navbar";
+import "@/Style_Script/globals.css";
+import AdminNavbar from "@/component/adminnavbar";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -24,7 +25,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body>
-        <Navbar />
+        <AdminNavbar />
         {children}
         <p>FOOTER</p>
       </body>
